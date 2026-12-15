@@ -14,5 +14,5 @@ Read the existing context before working here; follow its applicable instruction
 Read `README.md` for project orientation and current work.
 
 Follow relevant files linked from the memory indexes. Keep these sources authoritative;
-do not copy their contents into separate Codex memory. Report missing local paths
+do not copy their contents into separate agent memory. Report missing local paths
 and use the available repository notes rather than inventing context.
